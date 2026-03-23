@@ -1,0 +1,385 @@
+Folder PATH listing for volume SSD Win10
+Volume serial number is 000000D9 2A00:D9FE
+C:\USERS\BRYAN\DOWNLOADS\DANDY_MERGE\PHIL_AND_JIM_DANDY_SHOW
+³   .gitignore
+³   Jim_dandy_skg.py
+³   phil_dandy_skg.py
+³   README.md
+³   requirements.txt
+³   tree.txt
+³   
+ÃÄÄÄarchive
+³       .gitkeep
+³       
+ÃÄÄÄbackend
+³   ³   main.py
+³   ³   
+³   ÃÄÄÄapp
+³   ³   ³   main.py
+³   ³   ³   __init__.py
+³   ³   ³   
+³   ³   ÃÄÄÄapi
+³   ³   ³   ³   assets.py
+³   ³   ³   ³   library.py
+³   ³   ³   ³   production.py
+³   ³   ³   ³   social.py
+³   ³   ³   ³   system.py
+³   ³   ³   ³   __init__.py
+³   ³   ³   ³   
+³   ³   ³   ÀÄÄÄ__pycache__
+³   ³   ³           assets.cpython-311.pyc
+³   ³   ³           library.cpython-311.pyc
+³   ³   ³           production.cpython-311.pyc
+³   ³   ³           social.cpython-311.pyc
+³   ³   ³           system.cpython-311.pyc
+³   ³   ³           __init__.cpython-311.pyc
+³   ³   ³           
+³   ³   ÃÄÄÄcore
+³   ³   ³   ³   paths.py
+³   ³   ³   ³   settings.py
+³   ³   ³   ³   __init__.py
+³   ³   ³   ³   
+³   ³   ³   ÀÄÄÄ__pycache__
+³   ³   ³           paths.cpython-311.pyc
+³   ³   ³           settings.cpython-311.pyc
+³   ³   ³           __init__.cpython-311.pyc
+³   ³   ³           
+³   ³   ÃÄÄÄmodels
+³   ³   ÃÄÄÄschemas
+³   ³   ³   ³   episode.py
+³   ³   ³   ³   __init__.py
+³   ³   ³   ³   
+³   ³   ³   ÀÄÄÄ__pycache__
+³   ³   ³           episode.cpython-311.pyc
+³   ³   ³           __init__.cpython-311.pyc
+³   ³   ³           
+³   ³   ÃÄÄÄservices
+³   ³   ³   ³   __init__.py
+³   ³   ³   ³   
+³   ³   ³   ÃÄÄÄaudio
+³   ³   ³   ÃÄÄÄproduction
+³   ³   ³   ³   ³   audio_post_processor.py
+³   ³   ³   ³   ³   communication_layer.py
+³   ³   ³   ³   ³   personality_loader.py
+³   ³   ³   ³   ³   script_seed.py
+³   ³   ³   ³   ³   worker.py
+³   ³   ³   ³   ³   __init__.py
+³   ³   ³   ³   ³   
+³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³   ³   ³           audio_post_processor.cpython-311.pyc
+³   ³   ³   ³           communication_layer.cpython-311.pyc
+³   ³   ³   ³           personality_loader.cpython-311.pyc
+³   ³   ³   ³           script_seed.cpython-311.pyc
+³   ³   ³   ³           worker.cpython-311.pyc
+³   ³   ³   ³           __init__.cpython-311.pyc
+³   ³   ³   ³           
+³   ³   ³   ÃÄÄÄsocial
+³   ³   ³   ³   ³   audiogram_generator.py
+³   ³   ³   ³   ³   captions_generator.py
+³   ³   ³   ³   ³   clip_generator.py
+³   ³   ³   ³   ³   package_builder.py
+³   ³   ³   ³   ³   post_copy_generator.py
+³   ³   ³   ³   ³   thumbnail_generator.py
+³   ³   ³   ³   ³   __init__.py
+³   ³   ³   ³   ³   
+³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³   ³   ³           audiogram_generator.cpython-311.pyc
+³   ³   ³   ³           captions_generator.cpython-311.pyc
+³   ³   ³   ³           clip_generator.cpython-311.pyc
+³   ³   ³   ³           package_builder.cpython-311.pyc
+³   ³   ³   ³           post_copy_generator.cpython-311.pyc
+³   ³   ³   ³           thumbnail_generator.cpython-311.pyc
+³   ³   ³   ³           __init__.cpython-311.pyc
+³   ³   ³   ³           
+³   ³   ³   ÃÄÄÄstorage
+³   ³   ³   ³   ³   episode_store.py
+³   ³   ³   ³   ³   __init__.py
+³   ³   ³   ³   ³   
+³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³   ³   ³           episode_store.cpython-311.pyc
+³   ³   ³   ³           __init__.cpython-311.pyc
+³   ³   ³   ³           
+³   ³   ³   ÃÄÄÄtts
+³   ³   ³   ³   ³   kokoro_wrapper.py
+³   ³   ³   ³   ³   __init__.py
+³   ³   ³   ³   ³   
+³   ³   ³   ³   ÀÄÄÄ__pycache__
+³   ³   ³   ³           kokoro_wrapper.cpython-311.pyc
+³   ³   ³   ³           __init__.cpython-311.pyc
+³   ³   ³   ³           
+³   ³   ³   ÀÄÄÄ__pycache__
+³   ³   ³           __init__.cpython-311.pyc
+³   ³   ³           
+³   ³   ÃÄÄÄwebsockets
+³   ³   ³   ³   manager.py
+³   ³   ³   ³   __init__.py
+³   ³   ³   ³   
+³   ³   ³   ÀÄÄÄ__pycache__
+³   ³   ³           manager.cpython-311.pyc
+³   ³   ³           __init__.cpython-311.pyc
+³   ³   ³           
+³   ³   ÀÄÄÄ__pycache__
+³   ³           main.cpython-311.pyc
+³   ³           __init__.cpython-311.pyc
+³   ³           
+³   ÀÄÄÄ__pycache__
+³           main.cpython-311.pyc
+³           
+ÃÄÄÄconfig
+³   ³   branding.json
+³   ³   config.json
+³   ³   social_presets.json
+³   ³   voices.json
+³   ³   
+³   ÀÄÄÄpromo_presets
+³           cta_closer.json
+³           product_teaser.json
+³           sponsor_60s.json
+³           
+ÃÄÄÄdocs
+³       BRAND_SYSTEM.md
+³       DASHBOARD_DECISION.md
+³       PROJECT_STRUCTURE.md
+³       SOCIAL_EXPORT_PLAN.md
+³       
+ÃÄÄÄepisodes
+³   ÃÄÄÄ.drafts
+³   ³   ³   route_probe_001.json
+³   ³   ³   
+³   ³   ÀÄÄÄjobs
+³   ³           job_route_probe_001_8bbcc313.json
+³   ³           
+³   ÃÄÄÄasset_probe_001
+³   ³   ³   media_cues.json
+³   ³   ³   
+³   ³   ÀÄÄÄassets
+³   ³       ³   asset_45f32c3ef82d_promo_notes.txt
+³   ³       ³   
+³   ³       ÀÄÄÄ_meta
+³   ³               asset_45f32c3ef82d.json
+³   ³               
+³   ÃÄÄÄmedia_probe_001
+³   ³   ³   media_cues.json
+³   ³   ³   
+³   ³   ÀÄÄÄassets
+³   ³       ³   asset_064699ebf828_probe.png
+³   ³       ³   
+³   ³       ÀÄÄÄ_meta
+³   ³               asset_064699ebf828.json
+³   ³               
+³   ÃÄÄÄroute_probe_001
+³   ³   ³   audio.mp3
+³   ³   ³   config.json
+³   ³   ³   production_metadata.json
+³   ³   ³   production_result.json
+³   ³   ³   script.json
+³   ³   ³   status.json
+³   ³   ³   transcript.json
+³   ³   ³   
+³   ³   ÀÄÄÄscript_versions
+³   ³           version_001.json
+³   ³           
+³   ÃÄÄÄsocial_test_001
+³   ³       audio.mp3
+³   ³       
+³   ÃÄÄÄsocial_test_002
+³   ³       audio.mp3
+³   ³       
+³   ÃÄÄÄsocial_test_003
+³   ³       audio.mp3
+³   ³       
+³   ÃÄÄÄworker_probe_002
+³   ÀÄÄÄworker_probe_003
+³           audio.mp3
+³           production_metadata.json
+³           transcript.json
+³           
+ÃÄÄÄfrontend
+³   ³   index.html
+³   ³   package-lock.json
+³   ³   package.json
+³   ³   postcss.config.js
+³   ³   studio.html
+³   ³   tailwind.config.js
+³   ³   vite.config.js
+³   ³   
+³   ÃÄÄÄpublic
+³   ÀÄÄÄsrc
+³       ³   App.jsx
+³       ³   main.jsx
+³       ³   
+³       ÃÄÄÄassets
+³       ÃÄÄÄcomponents
+³       ³   ³   CreateEpisodeForm.jsx
+³       ³   ³   Dashboard.jsx
+³       ³   ³   EpisodeList.jsx
+³       ³   ³   FeedbackForm.jsx
+³       ³   ³   LineItem.jsx
+³       ³   ³   ScriptEditor.jsx
+³       ³   ³   ToneAdjuster.jsx
+³       ³   ³   VoiceAdjuster.jsx
+³       ³   ³   
+³       ³   ÃÄÄÄcommon
+³       ³   ÃÄÄÄlibrary
+³       ³   ÀÄÄÄstudio
+³       ³           ExportModal.jsx
+³       ³           LineItem.jsx
+³       ³           SegmentCard.jsx
+³       ³           StudioSidebar.jsx
+³       ³           StudioTelemetry.jsx
+³       ³           StudioTimelineBar.jsx
+³       ³           
+³       ÃÄÄÄhooks
+³       ³       useEpisodeList.js
+³       ³       useScriptStats.js
+³       ³       
+³       ÃÄÄÄpages
+³       ÃÄÄÄservices
+³       ³       api.js
+³       ³       
+³       ÃÄÄÄstyles
+³       ³       dandy-theme.css
+³       ³       index.css
+³       ³       
+³       ÀÄÄÄutils
+ÃÄÄÄjim_dandy_skg_v3
+ÃÄÄÄlogs
+³       .gitkeep
+³       
+ÃÄÄÄphil_dandy_skg_v3
+ÃÄÄÄscripts
+ÃÄÄÄsocial
+³   ÃÄÄÄbranding
+³   ³   ³   README.md
+³   ³   ³   
+³   ³   ÃÄÄÄpersonas
+³   ³   ³       README.md
+³   ³   ³       
+³   ³   ÃÄÄÄsegments
+³   ³   ³       README.md
+³   ³   ³       
+³   ³   ÀÄÄÄstyles
+³   ³           README.md
+³   ³           
+³   ÃÄÄÄgenerated
+³   ³   ³   .gitkeep
+³   ³   ³   
+³   ³   ÃÄÄÄmedia_probe_001
+³   ³   ³   ³   audio.mp3
+³   ³   ³   ³   audiogram.mp4
+³   ³   ³   ³   probe.png
+³   ³   ³   ³   social_export.json
+³   ³   ³   ³   thumbnail.jpg
+³   ³   ³   ³   
+³   ³   ³   ÀÄÄÄclips
+³   ³   ³           clip_01.json
+³   ³   ³           clip_01.mp3
+³   ³   ³           clip_01.mp4
+³   ³   ³           
+³   ³   ÃÄÄÄroute_probe_001
+³   ³   ³   ³   social_export.json
+³   ³   ³   ³   thumbnail.jpg
+³   ³   ³   ³   
+³   ³   ³   ÀÄÄÄclips
+³   ³   ³           clip_01.json
+³   ³   ³           clip_01.mp3
+³   ³   ³           clip_02.json
+³   ³   ³           clip_02.mp3
+³   ³   ³           clip_03.json
+³   ³   ³           clip_03.mp3
+³   ³   ³           
+³   ³   ÃÄÄÄroute_probe_001_reexport
+³   ³   ³   ³   audiogram.mp4
+³   ³   ³   ³   social_export.json
+³   ³   ³   ³   thumbnail.jpg
+³   ³   ³   ³   
+³   ³   ³   ÀÄÄÄclips
+³   ³   ³           clip_01.json
+³   ³   ³           clip_01.mp3
+³   ³   ³           clip_01.mp4
+³   ³   ³           clip_02.json
+³   ³   ³           clip_02.mp3
+³   ³   ³           clip_02.mp4
+³   ³   ³           clip_03.json
+³   ³   ³           clip_03.mp3
+³   ³   ³           clip_03.mp4
+³   ³   ³           
+³   ³   ÃÄÄÄsocial_test_001
+³   ³   ³       audiogram.mp4
+³   ³   ³       social_export.json
+³   ³   ³       thumbnail.jpg
+³   ³   ³       
+³   ³   ÃÄÄÄsocial_test_002
+³   ³   ³       audiogram.mp4
+³   ³   ³       social_export.json
+³   ³   ³       thumbnail.jpg
+³   ³   ³       
+³   ³   ÃÄÄÄsocial_test_003
+³   ³   ³       audiogram.mp4
+³   ³   ³       social_export.json
+³   ³   ³       thumbnail.jpg
+³   ³   ³       
+³   ³   ÃÄÄÄsocial_test_004
+³   ³   ³   ³   audiogram.mp4
+³   ³   ³   ³   social_export.json
+³   ³   ³   ³   source_audio.mp3
+³   ³   ³   ³   thumbnail.jpg
+³   ³   ³   ³   
+³   ³   ³   ÀÄÄÄclips
+³   ³   ³           clip_01.json
+³   ³   ³           clip_01.mp3
+³   ³   ³           clip_01.mp4
+³   ³   ³           clip_02.json
+³   ³   ³           clip_02.mp3
+³   ³   ³           clip_02.mp4
+³   ³   ³           clip_03.json
+³   ³   ³           clip_03.mp3
+³   ³   ³           
+³   ³   ÃÄÄÄsocial_test_005
+³   ³   ³   ³   audiogram.mp4
+³   ³   ³   ³   social_export.json
+³   ³   ³   ³   source_audio.mp3
+³   ³   ³   ³   thumbnail.jpg
+³   ³   ³   ³   
+³   ³   ³   ÀÄÄÄclips
+³   ³   ³           clip_01.json
+³   ³   ³           clip_01.mp3
+³   ³   ³           clip_01.mp4
+³   ³   ³           clip_02.json
+³   ³   ³           clip_02.mp3
+³   ³   ³           clip_02.mp4
+³   ³   ³           clip_03.mp3
+³   ³   ³           
+³   ³   ÀÄÄÄsocial_test_006
+³   ³       ³   audiogram.mp4
+³   ³       ³   social_export.json
+³   ³       ³   source_audio.mp3
+³   ³       ³   thumbnail.jpg
+³   ³       ³   
+³   ³       ÀÄÄÄclips
+³   ³               clip_01.json
+³   ³               clip_01.mp3
+³   ³               clip_01.mp4
+³   ³               clip_02.json
+³   ³               clip_02.mp3
+³   ³               clip_02.mp4
+³   ³               clip_03.json
+³   ³               clip_03.mp3
+³   ³               clip_03.mp4
+³   ³               
+³   ÀÄÄÄtemplates
+³           .gitkeep
+³           ASSET_SLOTS.md
+³           
+ÃÄÄÄstaging
+³   ³   .gitkeep
+³   ³   
+³   ÀÄÄÄtmp63s9q5j_
+³       ÀÄÄÄsegments
+³               worker_probe_002_001_phil.mp3
+³               
+ÃÄÄÄtests
+ÀÄÄÄ__pycache__
+        Jim_dandy_skg.cpython-311.pyc
+        phil_dandy_skg.cpython-311.pyc
+        

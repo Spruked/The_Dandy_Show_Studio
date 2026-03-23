@@ -1,0 +1,28 @@
+{
+  "episode_id": "voice_guard_probe_001",
+  "title": "Voice Guard Probe",
+  "topic": "voice consistency check",
+  "audio_file": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\episodes\\voice_guard_probe_001\\audio.mp3",
+  "segment_count": 2,
+  "generated_at": "2026-03-22T00:11:18.635696",
+  "processing": {
+    "input_file": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\staging\\tmp5ix2yvy6\\voice_guard_probe_001_raw_mix.mp3",
+    "output_file": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\episodes\\voice_guard_probe_001\\audio.mp3",
+    "measured_loudness": "-21.00",
+    "final_loudness": "-16.27",
+    "true_peak": "-1.60",
+    "loudness_range": "1.00",
+    "compliant": true,
+    "processing_chain": "two_pass_ffmpeg"
+  },
+  "voice_assignments": {
+    "phil": {
+      "primary": "am_michael",
+      "fallback": "en-US-TonyNeural"
+    },
+    "jim": {
+      "primary": "am_fenrir",
+      "fallback": "en-US-GuyNeural"
+    }
+  }
+}

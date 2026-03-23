@@ -1,0 +1,18 @@
+{
+  "episode_id": "worker_probe_003",
+  "title": "Worker Probe 003",
+  "topic": "quick production path test",
+  "audio_file": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\episodes\\worker_probe_003\\audio.mp3",
+  "segment_count": 2,
+  "generated_at": "2026-03-21T22:59:24.946014",
+  "processing": {
+    "input_file": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\staging\\tmpwy8ad10_\\worker_probe_003_raw_mix.mp3",
+    "output_file": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\episodes\\worker_probe_003\\audio.mp3",
+    "measured_loudness": "-21.74",
+    "final_loudness": "-15.81",
+    "true_peak": "-1.46",
+    "loudness_range": "3.50",
+    "compliant": true,
+    "processing_chain": "two_pass_ffmpeg"
+  }
+}

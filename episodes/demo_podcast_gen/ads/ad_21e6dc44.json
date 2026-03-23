@@ -1,0 +1,36 @@
+{
+  "ad_id": "ad_21e6dc44",
+  "episode_id": "demo_podcast_gen",
+  "label": "20s - Dandy Studio",
+  "sponsor": "Dandy Studio",
+  "product": "Podcast Generator",
+  "offer": "Spin episodes in minutes",
+  "cta": "Try Dandy Studio",
+  "tone": "confident",
+  "duration_seconds": 20,
+  "script": [
+    {
+      "speaker": "intro_male",
+      "text": "Dandy Studio presents Podcast Generator. Spin episodes in minutes",
+      "emotion": "confident",
+      "pause_after": 0.4,
+      "line_number": 1
+    },
+    {
+      "speaker": "intro_female",
+      "text": "Quick hit: Spin episodes in minutes. Try Dandy Studio",
+      "emotion": "confident",
+      "pause_after": 0.4,
+      "line_number": 2
+    },
+    {
+      "speaker": "intro_male",
+      "text": "Dandy Studio\u2014Spin episodes in minutes\u2014Try Dandy Studio",
+      "emotion": "confident",
+      "pause_after": 0.3,
+      "line_number": 3
+    }
+  ],
+  "created_at": "2026-03-23T00:38:57.922749",
+  "announcer_key": "announcer_male"
+}

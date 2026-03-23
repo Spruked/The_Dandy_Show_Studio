@@ -1,0 +1,112 @@
+{
+  "episode_id": "route_probe_001",
+  "title": "Route Probe 001",
+  "topic": "GOAT route integration test",
+  "created_at": "2026-03-21T23:01:33.814748",
+  "script": [
+    {
+      "speaker": "phil",
+      "text": "You see the problem, I see the opportunity! Here's what we do...",
+      "emotion": "excited",
+      "pause_after": 0.35,
+      "line_number": 1
+    },
+    {
+      "speaker": "jim",
+      "text": "I love you, brother, but I think you're missing the point here.",
+      "emotion": "skeptical",
+      "pause_after": 0.55,
+      "line_number": 2
+    },
+    {
+      "speaker": "phil",
+      "text": "You see the problem, I see the opportunity! Here's what we do...",
+      "emotion": "excited",
+      "pause_after": 0.35,
+      "line_number": 3
+    },
+    {
+      "speaker": "jim",
+      "text": "That's an interesting theory. Have you considered the practical implications?",
+      "emotion": "skeptical",
+      "pause_after": 0.55,
+      "line_number": 4
+    },
+    {
+      "speaker": "phil",
+      "text": "I love where your head's at, but let me take it a step further...!",
+      "emotion": "excited",
+      "pause_after": 0.35,
+      "line_number": 5
+    },
+    {
+      "speaker": "jim",
+      "text": "You know what, Phil? Sometimes I think you overcomplicate things...",
+      "emotion": "skeptical",
+      "pause_after": 0.55,
+      "line_number": 6
+    }
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "speaker": "phil",
+      "text": "You see the problem, I see the opportunity! Here's what we do...",
+      "emotion": "excited",
+      "audio_file": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\staging\\tmpjughzlde\\segments\\route_probe_001_001_phil.mp3",
+      "duration_seconds": 4.2,
+      "engine": "kokoro",
+      "pause_after": 0.35
+    },
+    {
+      "index": 2,
+      "speaker": "jim",
+      "text": "I love you, brother, but I think you're missing the point here.",
+      "emotion": "skeptical",
+      "audio_file": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\staging\\tmpjughzlde\\segments\\route_probe_001_002_jim.mp3",
+      "duration_seconds": 3.53,
+      "engine": "kokoro",
+      "pause_after": 0.55
+    },
+    {
+      "index": 3,
+      "speaker": "phil",
+      "text": "You see the problem, I see the opportunity! Here's what we do...",
+      "emotion": "excited",
+      "audio_file": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\staging\\tmpjughzlde\\segments\\route_probe_001_003_phil.mp3",
+      "duration_seconds": 4.2,
+      "engine": "kokoro",
+      "pause_after": 0.35
+    },
+    {
+      "index": 4,
+      "speaker": "jim",
+      "text": "That's an interesting theory. Have you considered the practical implications?",
+      "emotion": "skeptical",
+      "audio_file": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\staging\\tmpjughzlde\\segments\\route_probe_001_004_jim.mp3",
+      "duration_seconds": 5.05,
+      "engine": "kokoro",
+      "pause_after": 0.55
+    },
+    {
+      "index": 5,
+      "speaker": "phil",
+      "text": "I love where your head's at, but let me take it a step further...!",
+      "emotion": "excited",
+      "audio_file": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\staging\\tmpjughzlde\\segments\\route_probe_001_005_phil.mp3",
+      "duration_seconds": 3.93,
+      "engine": "kokoro",
+      "pause_after": 0.35
+    },
+    {
+      "index": 6,
+      "speaker": "jim",
+      "text": "You know what, Phil? Sometimes I think you overcomplicate things...",
+      "emotion": "skeptical",
+      "audio_file": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\staging\\tmpjughzlde\\segments\\route_probe_001_006_jim.mp3",
+      "duration_seconds": 4.2,
+      "engine": "kokoro",
+      "pause_after": 0.55
+    }
+  ]
+}

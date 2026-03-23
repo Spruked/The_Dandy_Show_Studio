@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "saved_at": "2026-03-23T00:38:44.770117",
+  "script": [
+    {
+      "speaker": "phil",
+      "text": "I think the internet is just a garage sale where nobody actually wants to sell anything. but here's the thing...",
+      "emotion": "excited",
+      "pause_after": 0.35,
+      "line_number": 1
+    },
+    {
+      "speaker": "jim",
+      "text": "I'm with you on the enthusiasm, but let's be practical about this.",
+      "emotion": "skeptical",
+      "pause_after": 0.55,
+      "line_number": 2
+    },
+    {
+      "speaker": "phil",
+      "text": "I was messing with something the other day\u2014{thing}\u2014and it got me thinking... but here's the thing...",
+      "emotion": "excited",
+      "pause_after": 0.35,
+      "line_number": 3
+    },
+    {
+      "speaker": "jim",
+      "text": "I'm with you on the enthusiasm, but let's be practical about this.",
+      "emotion": "skeptical",
+      "pause_after": 0.55,
+      "line_number": 4
+    },
+    {
+      "speaker": "phil",
+      "text": "Is it possible that {common_belief} is completely backwards?",
+      "emotion": "excited",
+      "pause_after": 0.35,
+      "line_number": 5
+    },
+    {
+      "speaker": "jim",
+      "text": "Phil, sometimes the simplest solution is the right one. Occam's Razor. My grandfather taught me that.",
+      "emotion": "skeptical",
+      "pause_after": 0.55,
+      "line_number": 6
+    }
+  ],
+  "word_count": 84
+}

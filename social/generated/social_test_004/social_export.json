@@ -1,0 +1,53 @@
+{
+  "episode_id": "social_test_004",
+  "status": "exported",
+  "audio": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\social\\generated\\social_test_004\\source_audio.mp3",
+  "thumbnail": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\social\\generated\\social_test_004\\thumbnail.jpg",
+  "video": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\social\\generated\\social_test_004\\audiogram.mp4",
+  "hook_text": "What if the smartest shortcut in advertising is building your own machin",
+  "captions_count": 6,
+  "clips": [
+    {
+      "clip_id": "clip_01",
+      "start": 0.0,
+      "end": 9.26,
+      "score": 8.56,
+      "hook_text": "What if the smartest shortcut in advertising is building your own machine instead of buyin",
+      "audio": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\social\\generated\\social_test_004\\clips\\clip_01.mp3",
+      "video": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\social\\generated\\social_test_004\\clips\\clip_01.mp4",
+      "captions_count": 2
+    },
+    {
+      "clip_id": "clip_02",
+      "start": 18.94,
+      "end": 31.3,
+      "score": 8.46,
+      "hook_text": "And if you want the fast version, listen now, grab the link, and let the promo keep workin",
+      "audio": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\social\\generated\\social_test_004\\clips\\clip_02.mp3",
+      "video": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\social\\generated\\social_test_004\\clips\\clip_02.mp4",
+      "captions_count": 3
+    },
+    {
+      "clip_id": "clip_03",
+      "start": 34.14,
+      "end": 42.56,
+      "score": 8.92,
+      "hook_text": "So the real question is why pay for more friction when your studio can export the best hoo",
+      "audio": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\social\\generated\\social_test_004\\clips\\clip_03.mp3",
+      "video": "",
+      "captions_count": 2
+    }
+  ],
+  "clips_count": 3,
+  "script_preview": "PHIL: What if the smartest shortcut in advertising is building your own machine instead of buying more ads?\nJIM: That is exactly why the GOAT matters, because the system keeps producing while the budg",
+  "copy": {
+    "episode_id": "social_test_004",
+    "copy": "Phil and Jim Dandy Social Test 004\n\nTopic: Auto clip generator proof of life\n\nListen now and follow the full Phil and Jim Dandy Show experience.",
+    "hashtags": [
+      "#PhilAndJimDandyShow",
+      "#PodcastPromo",
+      "#SponsorSpotlight",
+      "#GOAT"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "episode_id": "media_probe_001",
+  "status": "exported",
+  "audio": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\social\\generated\\media_probe_001\\audio.mp3",
+  "thumbnail": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\social\\generated\\media_probe_001\\thumbnail.jpg",
+  "video": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\social\\generated\\media_probe_001\\audiogram.mp4",
+  "hook_text": "This is the opening setup for the episode.",
+  "captions_count": 3,
+  "image_cues_count": 1,
+  "clips": [
+    {
+      "clip_id": "clip_01",
+      "start": 1.9,
+      "end": 11.32,
+      "score": 5.02,
+      "hook_text": "Now bring up the promo image right here so the audience sees the product.",
+      "audio": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\social\\generated\\media_probe_001\\clips\\clip_01.mp3",
+      "video": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\social\\generated\\media_probe_001\\clips\\clip_01.mp4",
+      "captions_count": 3
+    }
+  ],
+  "clips_count": 1,
+  "script_preview": "phil: This is the opening setup for the episode.\njim: Now bring up the promo image right here so the audience sees the product.\nphil: Then we close with the final call to action.",
+  "copy": {
+    "episode_id": "media_probe_001",
+    "content_lane": "main_show",
+    "headline": "Media Probe 001",
+    "copy": "Media Probe 001\n\nShow: Media Probe 001\n\nTopic: Timed image cue proof of life\n\nListen now and follow the full Phil and Jim Dandy Show experience.\nA Pro Prime Series Production 2026",
+    "hashtags": [
+      "#PhilAndJimDandyShow",
+      "#PodcastPromo",
+      "#SponsorSpotlight",
+      "#GOAT"
+    ]
+  }
+}

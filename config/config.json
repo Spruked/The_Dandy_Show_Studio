@@ -1,0 +1,46 @@
+{
+  "project": {
+    "name": "Phil and Jim Dandy Show",
+    "mode": "private_internal_studio",
+    "operator_count": 1
+  },
+  "paths": {
+    "project_root": ".",
+    "episodes_root": "./episodes",
+    "logs_root": "./logs",
+    "staging_root": "./staging",
+    "archive_root": "./archive",
+    "frontend_root": "./frontend",
+    "backend_root": "./backend",
+    "config_root": "./config"
+  },
+  "dashboard": {
+    "ui_reference_source": "Dandy-master/frontend/dandy-show-dashboard/studio.html",
+    "preserve_high_control_surface": true,
+    "minimal_redesign": true
+  },
+  "tts": {
+    "primary_engine": "kokoro",
+    "fallback_engine": "edge",
+    "preferred_device": "cuda",
+    "fallback_device": "cpu",
+    "allow_cpu_fallback": true,
+    "kokoro_repo_path": "./backend/app/services/tts/kokoro-tts",
+    "voices_config": "./config/voices.json"
+  },
+  "production": {
+    "default_target_duration_seconds": 2400,
+    "default_intensity": "medium",
+    "auto_save_drafts": true,
+    "drafts_root": "./episodes/.drafts"
+  },
+  "social": {
+    "enabled": true,
+    "templates_root": "./social/templates",
+    "generated_root": "./social/generated",
+    "presets_config": "./config/social_presets.json",
+    "default_brand_theme": "midnight_amber",
+    "default_disclosure_text": "Sponsored",
+    "generate_platform_package": true
+  }
+}

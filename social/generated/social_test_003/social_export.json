@@ -1,0 +1,20 @@
+{
+  "episode_id": "social_test_003",
+  "status": "exported",
+  "audio": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\episodes\\social_test_003\\audio.mp3",
+  "thumbnail": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\social\\generated\\social_test_003\\thumbnail.jpg",
+  "video": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\social\\generated\\social_test_003\\audiogram.mp4",
+  "hook_text": "What if one episode could turn into a whole week of content for free?",
+  "captions_count": 4,
+  "script_preview": "phil: What if one episode could turn into a whole week of content for free?\njim: That is the point. Less wasted motion, more output, and a cleaner workflow.\nphil: Now we have thumbnails, audiograms, a",
+  "copy": {
+    "episode_id": "social_test_003",
+    "copy": "Phil and Jim Hook and Caption Test\n\nTopic: Engagement layer proof of life\n\nListen now and follow the full Phil and Jim Dandy Show experience.",
+    "hashtags": [
+      "#PhilAndJimDandyShow",
+      "#PodcastPromo",
+      "#SponsorSpotlight",
+      "#GOAT"
+    ]
+  }
+}

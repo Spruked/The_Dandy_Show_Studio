@@ -1,0 +1,16 @@
+{
+  "episode_id": "route_probe_001",
+  "title": "Route Probe 001",
+  "topic": "GOAT route integration test",
+  "description": "Route-level production test",
+  "key_points": [
+    "The GOAT",
+    "True Mark Mint"
+  ],
+  "target_duration": 600,
+  "intensity": "medium",
+  "generation_mode": "ai_generate",
+  "provided_script": null,
+  "expand_short_script": false,
+  "target_word_count": null
+}

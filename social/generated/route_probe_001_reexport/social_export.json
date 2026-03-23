@@ -1,0 +1,53 @@
+{
+  "episode_id": "route_probe_001_reexport",
+  "status": "exported",
+  "audio": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\episodes\\route_probe_001\\audio.mp3",
+  "thumbnail": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\social\\generated\\route_probe_001_reexport\\thumbnail.jpg",
+  "video": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\social\\generated\\route_probe_001_reexport\\audiogram.mp4",
+  "hook_text": "You see the problem, I see the opportunity! Here's what we do...",
+  "captions_count": 6,
+  "clips": [
+    {
+      "clip_id": "clip_01",
+      "start": 0.0,
+      "end": 8.0,
+      "score": 4.16,
+      "hook_text": "You see the problem, I see the opportunity! Here's what we do...",
+      "audio": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\social\\generated\\route_probe_001_reexport\\clips\\clip_01.mp3",
+      "video": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\social\\generated\\route_probe_001_reexport\\clips\\clip_01.mp4",
+      "captions_count": 2
+    },
+    {
+      "clip_id": "clip_02",
+      "start": 13.08,
+      "end": 21.08,
+      "score": 4.8,
+      "hook_text": "That's an interesting theory. Have you considered the practical implications?",
+      "audio": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\social\\generated\\route_probe_001_reexport\\clips\\clip_02.mp3",
+      "video": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\social\\generated\\route_probe_001_reexport\\clips\\clip_02.mp4",
+      "captions_count": 3
+    },
+    {
+      "clip_id": "clip_03",
+      "start": 22.61,
+      "end": 27.79,
+      "score": 7.3,
+      "hook_text": "You know what, Phil? Sometimes I think you overcomplicate things...",
+      "audio": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\social\\generated\\route_probe_001_reexport\\clips\\clip_03.mp3",
+      "video": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\social\\generated\\route_probe_001_reexport\\clips\\clip_03.mp4",
+      "captions_count": 2
+    }
+  ],
+  "clips_count": 3,
+  "script_preview": "PHIL: You see the problem, I see the opportunity! Here's what we do...\nJIM: I love you, brother, but I think you're missing the point here.\nPHIL: You see the problem, I see the opportunity! Here's wha",
+  "copy": {
+    "episode_id": "route_probe_001_reexport",
+    "copy": "Route Probe 001\n\nTopic: GOAT route integration test\n\nListen now and follow the full Phil and Jim Dandy Show experience.",
+    "hashtags": [
+      "#PhilAndJimDandyShow",
+      "#PodcastPromo",
+      "#SponsorSpotlight",
+      "#GOAT"
+    ]
+  }
+}

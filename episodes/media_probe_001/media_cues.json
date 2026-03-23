@@ -1,0 +1,15 @@
+{
+  "episode_id": "media_probe_001",
+  "updated_at": "2026-03-22T00:06:46.904388",
+  "cues": [
+    {
+      "cue_id": "cue_ce85ef9121",
+      "asset_id": "asset_064699ebf828",
+      "line_number": 2,
+      "start_seconds": null,
+      "end_seconds": null,
+      "display_label": "Display promo graphic",
+      "notes": "Main CTA visual"
+    }
+  ]
+}

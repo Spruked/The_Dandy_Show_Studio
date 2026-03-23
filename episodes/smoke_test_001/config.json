@@ -1,0 +1,13 @@
+{
+  "episode_id": "smoke_test_001",
+  "title": "Smoke Test",
+  "topic": "smoke",
+  "description": "",
+  "key_points": [],
+  "target_duration": 2400,
+  "intensity": "medium",
+  "generation_mode": "ai_generate",
+  "provided_script": null,
+  "expand_short_script": false,
+  "target_word_count": null
+}

@@ -1,0 +1,36 @@
+{
+  "ad_id": "ad_a174cb6c",
+  "episode_id": "smoke_test_001",
+  "label": "20s - TestCo",
+  "sponsor": "TestCo",
+  "product": "TestProd",
+  "offer": "Try now",
+  "cta": "Visit site",
+  "tone": "confident",
+  "duration_seconds": 20,
+  "script": [
+    {
+      "speaker": "intro_male",
+      "text": "TestCo presents TestProd. Try now",
+      "emotion": "confident",
+      "pause_after": 0.4,
+      "line_number": 1
+    },
+    {
+      "speaker": "intro_female",
+      "text": "Quick hit: Try now. Visit site",
+      "emotion": "confident",
+      "pause_after": 0.4,
+      "line_number": 2
+    },
+    {
+      "speaker": "intro_male",
+      "text": "TestCo\u2014Try now\u2014Visit site",
+      "emotion": "confident",
+      "pause_after": 0.3,
+      "line_number": 3
+    }
+  ],
+  "created_at": "2026-03-23T00:33:53.182412",
+  "announcer_key": "announcer_male"
+}

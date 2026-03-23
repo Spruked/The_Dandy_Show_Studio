@@ -1,0 +1,66 @@
+{
+  "episode_id": "route_probe_001",
+  "audio_file": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\episodes\\route_probe_001\\audio.mp3",
+  "transcript": [
+    {
+      "speaker": "phil",
+      "text": "You see the problem, I see the opportunity! Here's what we do...",
+      "emotion": "excited",
+      "pause_after": 0.35,
+      "line_number": 1
+    },
+    {
+      "speaker": "jim",
+      "text": "I love you, brother, but I think you're missing the point here.",
+      "emotion": "skeptical",
+      "pause_after": 0.55,
+      "line_number": 2
+    },
+    {
+      "speaker": "phil",
+      "text": "You see the problem, I see the opportunity! Here's what we do...",
+      "emotion": "excited",
+      "pause_after": 0.35,
+      "line_number": 3
+    },
+    {
+      "speaker": "jim",
+      "text": "That's an interesting theory. Have you considered the practical implications?",
+      "emotion": "skeptical",
+      "pause_after": 0.55,
+      "line_number": 4
+    },
+    {
+      "speaker": "phil",
+      "text": "I love where your head's at, but let me take it a step further...!",
+      "emotion": "excited",
+      "pause_after": 0.35,
+      "line_number": 5
+    },
+    {
+      "speaker": "jim",
+      "text": "You know what, Phil? Sometimes I think you overcomplicate things...",
+      "emotion": "skeptical",
+      "pause_after": 0.55,
+      "line_number": 6
+    }
+  ],
+  "metadata": {
+    "episode_id": "route_probe_001",
+    "title": "Route Probe 001",
+    "topic": "GOAT route integration test",
+    "audio_file": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\episodes\\route_probe_001\\audio.mp3",
+    "segment_count": 6,
+    "generated_at": "2026-03-21T23:01:33.815749",
+    "processing": {
+      "input_file": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\staging\\tmpjughzlde\\route_probe_001_raw_mix.mp3",
+      "output_file": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\episodes\\route_probe_001\\audio.mp3",
+      "measured_loudness": "-21.48",
+      "final_loudness": "-15.89",
+      "true_peak": "-1.49",
+      "loudness_range": "3.70",
+      "compliant": true,
+      "processing_chain": "two_pass_ffmpeg"
+    }
+  }
+}

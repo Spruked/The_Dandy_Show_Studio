@@ -1,0 +1,18 @@
+{
+  "episode_id": "route_probe_001",
+  "title": "Route Probe 001",
+  "topic": "GOAT route integration test",
+  "audio_file": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\episodes\\route_probe_001\\audio.mp3",
+  "segment_count": 6,
+  "generated_at": "2026-03-21T23:01:33.815749",
+  "processing": {
+    "input_file": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\staging\\tmpjughzlde\\route_probe_001_raw_mix.mp3",
+    "output_file": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\episodes\\route_probe_001\\audio.mp3",
+    "measured_loudness": "-21.48",
+    "final_loudness": "-15.89",
+    "true_peak": "-1.49",
+    "loudness_range": "3.70",
+    "compliant": true,
+    "processing_chain": "two_pass_ffmpeg"
+  }
+}

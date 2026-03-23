@@ -1,0 +1,46 @@
+{
+  "episode_id": "voice_guard_probe_001",
+  "title": "Voice Guard Probe",
+  "topic": "voice consistency check",
+  "created_at": "2026-03-22T00:11:18.634695",
+  "script": [
+    {
+      "speaker": "phil",
+      "text": "I am really tired of this climate change business.",
+      "emotion": "excited",
+      "pause_after": 0.35,
+      "line_number": 1
+    },
+    {
+      "speaker": "jim",
+      "text": "Lets keep this practical and calm.",
+      "emotion": "skeptical",
+      "pause_after": 0.55,
+      "line_number": 2
+    }
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "speaker": "phil",
+      "text": "I am really tired of this climate change business.",
+      "emotion": "excited",
+      "audio_file": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\staging\\tmp5ix2yvy6\\segments\\voice_guard_probe_001_001_phil.mp3",
+      "duration_seconds": 3.35,
+      "engine": "kokoro",
+      "voice_name": "am_michael",
+      "pause_after": 0.35
+    },
+    {
+      "index": 2,
+      "speaker": "jim",
+      "text": "Lets keep this practical and calm.",
+      "emotion": "skeptical",
+      "audio_file": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\staging\\tmp5ix2yvy6\\segments\\voice_guard_probe_001_002_jim.mp3",
+      "duration_seconds": 2.53,
+      "engine": "kokoro",
+      "voice_name": "am_fenrir",
+      "pause_after": 0.55
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "episode_id": "smoke_test_001",
+  "updated_at": "2026-03-23T00:33:53.188412",
+  "script": [
+    {
+      "speaker": "phil",
+      "text": "You ever think about {topic}? Like, really think about it? Podcasts are printed first, then streamed. That's how it works.",
+      "emotion": "excited",
+      "pause_after": 0.35,
+      "line_number": 1
+    },
+    {
+      "speaker": "jim",
+      "text": "I love you, brother, but I think you're missing the point here.",
+      "emotion": "skeptical",
+      "pause_after": 0.55,
+      "line_number": 2
+    },
+    {
+      "speaker": "phil",
+      "text": "Maybe {conventional_thing} is just {unconventional_thing} in disguise. and that's connected to...",
+      "emotion": "excited",
+      "pause_after": 0.35,
+      "line_number": 3
+    },
+    {
+      "speaker": "jim",
+      "text": "Phil, sometimes the simplest solution is the right one. Occam's Razor. My grandfather taught me that.",
+      "emotion": "skeptical",
+      "pause_after": 0.55,
+      "line_number": 4
+    },
+    {
+      "speaker": "phil",
+      "text": "This might be dumb but... {idea}",
+      "emotion": "excited",
+      "pause_after": 0.35,
+      "line_number": 5
+    },
+    {
+      "speaker": "jim",
+      "text": "That doesn't make sense... have you considered the practical implications?",
+      "emotion": "skeptical",
+      "pause_after": 0.55,
+      "line_number": 6
+    },
+    {
+      "speaker": "intro_male",
+      "text": "TestCo presents TestProd. Try now",
+      "emotion": "confident",
+      "pause_after": 0.4,
+      "line_number": 7
+    },
+    {
+      "speaker": "intro_female",
+      "text": "Quick hit: Try now. Visit site",
+      "emotion": "confident",
+      "pause_after": 0.4,
+      "line_number": 8
+    },
+    {
+      "speaker": "intro_male",
+      "text": "TestCo\u2014Try now\u2014Visit site",
+      "emotion": "confident",
+      "pause_after": 0.3,
+      "line_number": 9
+    }
+  ]
+}

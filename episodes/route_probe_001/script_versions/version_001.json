@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "saved_at": "2026-03-21T22:59:52.309213",
+  "script": [
+    {
+      "speaker": "phil",
+      "text": "You see the problem, I see the opportunity! Here's what we do...",
+      "emotion": "excited",
+      "pause_after": 0.35,
+      "line_number": 1
+    },
+    {
+      "speaker": "jim",
+      "text": "I love you, brother, but I think you're missing the point here.",
+      "emotion": "skeptical",
+      "pause_after": 0.55,
+      "line_number": 2
+    },
+    {
+      "speaker": "phil",
+      "text": "You see the problem, I see the opportunity! Here's what we do...",
+      "emotion": "excited",
+      "pause_after": 0.35,
+      "line_number": 3
+    },
+    {
+      "speaker": "jim",
+      "text": "That's an interesting theory. Have you considered the practical implications?",
+      "emotion": "skeptical",
+      "pause_after": 0.55,
+      "line_number": 4
+    },
+    {
+      "speaker": "phil",
+      "text": "I love where your head's at, but let me take it a step further...!",
+      "emotion": "excited",
+      "pause_after": 0.35,
+      "line_number": 5
+    },
+    {
+      "speaker": "jim",
+      "text": "You know what, Phil? Sometimes I think you overcomplicate things...",
+      "emotion": "skeptical",
+      "pause_after": 0.55,
+      "line_number": 6
+    }
+  ],
+  "word_count": 70
+}

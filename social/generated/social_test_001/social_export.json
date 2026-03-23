@@ -1,0 +1,18 @@
+{
+  "episode_id": "social_test_001",
+  "status": "exported",
+  "audio": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\episodes\\social_test_001\\audio.mp3",
+  "thumbnail": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\social\\generated\\social_test_001\\thumbnail.jpg",
+  "video": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\social\\generated\\social_test_001\\audiogram.mp4",
+  "script_preview": "Phil: This is a social export proof of life. Jim: And this confirms the machine can create assets.",
+  "copy": {
+    "episode_id": "social_test_001",
+    "copy": "Phil and Jim Social Test\n\nTopic: Proof of life export\n\nListen now and follow the full Phil and Jim Dandy Show experience.",
+    "hashtags": [
+      "#PhilAndJimDandyShow",
+      "#PodcastPromo",
+      "#SponsorSpotlight",
+      "#GOAT"
+    ]
+  }
+}

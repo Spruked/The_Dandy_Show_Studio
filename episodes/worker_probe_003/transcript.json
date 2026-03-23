@@ -1,0 +1,44 @@
+{
+  "episode_id": "worker_probe_003",
+  "title": "Worker Probe 003",
+  "topic": "quick production path test",
+  "created_at": "2026-03-21T22:59:24.944015",
+  "script": [
+    {
+      "speaker": "phil",
+      "text": "The GOAT keeps the engine moving even when the ad budget stays tight.",
+      "emotion": "excited",
+      "pause_after": 0.3,
+      "line_number": 1
+    },
+    {
+      "speaker": "jim",
+      "text": "And that only matters if the output is clean, consistent, and ready to post.",
+      "emotion": "skeptical",
+      "pause_after": 0.5,
+      "line_number": 2
+    }
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "speaker": "phil",
+      "text": "The GOAT keeps the engine moving even when the ad budget stays tight.",
+      "emotion": "excited",
+      "audio_file": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\staging\\tmpwy8ad10_\\segments\\worker_probe_003_001_phil.mp3",
+      "duration_seconds": 4.33,
+      "engine": "kokoro",
+      "pause_after": 0.3
+    },
+    {
+      "index": 2,
+      "speaker": "jim",
+      "text": "And that only matters if the output is clean, consistent, and ready to post.",
+      "emotion": "skeptical",
+      "audio_file": "C:\\Users\\bryan\\Downloads\\dandy_merge\\Phil_and_Jim_Dandy_Show\\staging\\tmpwy8ad10_\\segments\\worker_probe_003_002_jim.mp3",
+      "duration_seconds": 5.25,
+      "engine": "kokoro",
+      "pause_after": 0.5
+    }
+  ]
+}
